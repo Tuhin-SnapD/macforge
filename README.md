@@ -222,4 +222,4 @@ macforge/
 
 ## License
 
-MIT
+MIT, see LICENSE
